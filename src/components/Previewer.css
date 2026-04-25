@@ -1,0 +1,26 @@
+.previewer-container {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(191, 216, 216);
+  box-shadow: 0 0 10px rgb(0, 0, 0, 0.1);
+}
+
+.title-previewer {
+  padding: 10px;
+  font-size: 20px;
+  color: white;
+  background: rgb(75, 162, 162);
+}
+
+.content-previewer {
+  width: 1000px;
+  font-size: 20px;
+
+  height: 500px;
+}
+
+p {
+  margin: 0;
+}
